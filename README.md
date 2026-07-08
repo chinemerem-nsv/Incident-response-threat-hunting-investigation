@@ -1,5 +1,3 @@
-![Incident Response Banner](banner.jpeg.jpeg)
-
 # Incident Response & Threat Hunting Investigation for a Nigerian Fintech Client
 
 ![Platform](https://img.shields.io/badge/Platform-Linux-blue?style=flat-square)
@@ -470,4 +468,5 @@ The technical findings, methodologies, and remediation recommendations are prese
 No confidential datasets, platform screenshots, evidence files, flags are included in this repository.
 
 The findings presented in this repository were developed through analysis of authentication logs, SIEM ticket history, personnel records, and supporting system artifacts provided as part of the case study. The original evidence files have been omitted because they are not authorized for public redistribution under the case study's sharing guidelines.
+
 ---
