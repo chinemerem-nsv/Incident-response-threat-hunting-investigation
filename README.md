@@ -1,4 +1,4 @@
-![Incident Response Banner](banner.jpeg)
+![Incident Response Banner](banner.jpeg.jpeg)
 
 # Incident Response & Threat Hunting Investigation for a Nigerian Fintech Client
 
