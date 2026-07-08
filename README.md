@@ -1,4 +1,4 @@
-![Incident Response Banner](assets/banner.png)
+![Incident Response Banner](banner.jpeg)
 
 # Incident Response & Threat Hunting Investigation for a Nigerian Fintech Client
 
@@ -452,19 +452,6 @@ The following improvements would strengthen detection, response, and overall sec
 
 ---
 
-# Repository Structure
-
-```
-.
-├── README.md
-├── assets
-│   └── banner.png
-└── docs
-    └── Mission_Brief.pdf
-```
-
----
-
 # Disclaimer
 
 This repository contains a sanitized version of a cybersecurity incident response and threat hunting investigation completed for training and portfolio demonstration purposes.
@@ -480,6 +467,7 @@ The technical findings, methodologies, and remediation recommendations are prese
 - Threat intelligence
 - Security reporting
 
-No confidential datasets, platform screenshots, evidence files, flags, or other participants' work are included in this repository.
+No confidential datasets, platform screenshots, evidence files, flags are included in this repository.
 
+The findings presented in this repository were developed through analysis of authentication logs, SIEM ticket history, personnel records, and supporting system artifacts provided as part of the case study. The original evidence files have been omitted because they are not authorized for public redistribution under the case study's sharing guidelines.
 ---
